@@ -1,0 +1,23 @@
+[
+  {
+    "photo_id": "lcperu-surco-20261202-0000",
+    "location_id": "lcperu-surco",
+    "date": "2026-12-02",
+    "source_url": "https://gritsee-ensemble.s3.us-east-1.amazonaws.com/grupolcperu-surco/quality/2026-12-03/20261202PM-20261202-211105_frame_0013_1.png",
+    "imagen_valida": true,
+    "pizza_cortada": true,
+    "corte_parejo": false,
+    "tipo_pizza": null,
+    "tiene_burbujas": null,
+    "bordes_limpios": null,
+    "distribucion": null,
+    "horneado": null,
+    "burbuja": null,
+    "score": null,
+    "veredicto": null,
+    "review_status": "REVIEWED",
+    "reviewer": "Reviewer 1",
+    "role": "reviewer",
+    "reviewed_at": "2026-12-03T21:47:39.322Z"
+  }
+]
